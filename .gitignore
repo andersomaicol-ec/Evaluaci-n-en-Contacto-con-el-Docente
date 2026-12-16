@@ -1,0 +1,12 @@
+# Binarios y compilados de Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Carpeta de configuración local de IntelliJ IDEA
+.idea/
+*.iml

@@ -1,0 +1,37 @@
+### 1. Verificar estado del servicio
+GET http://localhost:8080/api/health
+
+### 2. Listar todos los elementos
+GET http://localhost:8080/api/items
+
+### 3. Obtener un elemento por ID
+GET http://localhost:8080/api/items/1
+
+### 4. Crear un nuevo elemento (JSON)
+POST http://localhost:8080/api/items
+Content-Type: application/json
+
+{
+  "title": "Subir proyecto a GitHub",
+  "category": "Entrega",
+  "done": false
+}
+
+### 5. Actualizar un elemento existente
+PUT http://localhost:8080/api/items/2
+Content-Type: application/json
+
+{
+  "title": "Diseñar endpoints JSON",
+  "category": "Backend",
+  "done": true
+}
+
+### 6. Eliminar un elemento por ID
+DELETE http://localhost:8080/api/items/1
+
+### 7. Buscar elementos por palabra clave
+GET http://localhost:8080/api/search?q=Backend
+
+### 8. Obtener estadísticas del sistema
+GET http://localhost:8080/api/stats
