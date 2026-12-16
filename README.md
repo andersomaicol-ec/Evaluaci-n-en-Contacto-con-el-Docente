@@ -1,7 +1,7 @@
 # Sistema de Servicios Web en Go (JSON API)
 
 **Fecha:** Diciembre 2026  
-**Integrantes del grupo:** [Nombre 1], [Nombre 2], [Nombre 3]  
+**Integrantes del grupo:** michael shiguango  
 **Entorno de desarrollo:** Go 1.22+ e IntelliJ IDEA  
 
 ## Objetivo del programa
